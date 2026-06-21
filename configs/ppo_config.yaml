@@ -1,0 +1,13 @@
+algorithm: PPO
+num_qubits: 2
+dataset_path: data/datasets/unitaries_2q.pkl
+max_depth: 20
+fidelity_threshold: 0.99
+reward_shaping: true
+learning_rate: 0.0003
+n_steps: 2048
+batch_size: 64
+total_timesteps: 50000
+seed: 42
+model_dir: data/models
+run_name: ppo_2q_compilation

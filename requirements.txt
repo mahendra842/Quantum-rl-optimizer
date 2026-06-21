@@ -1,0 +1,10 @@
+qiskit==1.1.0
+qiskit-aer==0.14.2
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+numpy==1.26.4
+matplotlib==3.8.4
+scipy==1.13.0
+pandas==2.2.2
+pyyaml==6.0.1
+tqdm==4.66.4
